@@ -2,23 +2,23 @@
   "doors": [
     {
       "company": "Backplate Press",
-      "sells": "An engraved brass plate for the back of an inherited chair, clock or chest: its history and a note for the next owner.",
+      "sells": "An engraved brass plate for an inherited chair, clock or chest: its history, one repair, a note for the next owner.",
       "for_whom": "Families deciding which chair, clock or chest gets handed on, and what gets lost with it.",
       "price": "$18 per plate",
-      "sample": "WALNUT CHAIR, BOUGHT USED, 1978.\nSAT AT 11 TAYLOR COUCH DINNERS.\nREPAIRED BY RAY, MARCH 1994 (ONE RUNG).\nPLEASE KEEP THE BLUE CUSHION.\n— DOLORES & RAY, HARPER STREET"
+      "sample": "WALNUT CHAIR, BOUGHT USED, 1978.\nSAT AT 11 SUNDAY DINNERS.\nREPAIRED BY RAY, MARCH 1994 (ONE RUNG).\nPLEASE KEEP THE BLUE CUSHION.\n— DOLORES & RAY"
     },
     {
       "company": "90 Seconds at the Door",
       "sells": "The exact two-minute script for asking your landlord to fix the heat, with the sentence that ends the conversation.",
       "for_whom": "Tenants who write a perfect email and go quiet when the landlord actually answers.",
-      "price": "$5 per script",
+      "price": "$15 per script",
       "sample": "YOU, at the door, 9:10am: \"Morning, Mr. Okafor. 4B has had no heat since Tuesday the 3rd. It's 54 degrees inside. I need it fixed by Friday at noon, or I'll call the housing inspector.\"\nHIM: \"The guy is busy.\"\nYOU: \"I understand. Friday at noon.\"\nONE RULE: when he agrees, say thank you and leave. Do not explain again."
     },
     {
       "company": "Sniff Ledger",
       "sells": "A 20-minute walk card every Sunday: four stops, exact times, one rule for the week, tuned to your dog and your blocks.",
       "for_whom": "Owners of one bored apartment dog who sniffs the same hydrant twice.",
-      "price": "$4 per week",
+      "price": "$12 per week",
       "sample": "SNIFF WALK 14 · SAT 17 JAN · 19 MIN\n1. Elm St gate, 0:00 — sit 10 sec; cross after the white van.\n2. Bakery step, 0:04 — crumbs. Three sniffs, then \"let's go.\"\n3. Canal post 2, 0:09 — every dog on the block stops here. Let her read it for five seconds.\n4. Back door, 0:19 — paws wiped, water, door closed.\nTHIS WEEK'S ONE RULE: when she pulls at the corner, stop walking and wait for the leash to go slack."
     }
   ],
